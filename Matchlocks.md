@@ -17,8 +17,10 @@ To reload use one medium stone musket ball and two gunpowder in crafting menu.
 To reload use one medium stone musket ball and two gunpowder in crafting menu.
 ### Musketoon
 Can be reloaded with either one medium stone birdshot or one medium stone musket ball, both take one gunpowder in the crafting menu.
+___Requires design documents to make___
 ### Blunderbuss Pistol
 To reload use one small stone birdshot and one gunpowder
+___Requires design documents to make___
 ### Blunderbuss
 To reload use one large stone birdshot and two gunpowder
 
