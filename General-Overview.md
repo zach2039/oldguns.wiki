@@ -1,9 +1,9 @@
-**Old Guns supplies a collection of mid-15th century to early 19th century black powder arms to defend your homestead with:**
+**Old Guns supplies a collection of mid-15th century to early 19th century black powder arms and artillery to defend your homestead with!**
  
 - Tiered system of Matchlock, Wheellock, Flintlock, Caplock, and Rimfire firearms.
 - Weapons such as Derringers, Pistols, Carbines, Muskets, Blunderbusses.
-- Unconventional weapons like Duckfoot Pistols, Musketoons, Nock Guns, and other variants.
- 
+- Create naval guns, field cannons, rockets, and other ancient artillery pieces.
+
 
 **Most firearms are reloaded from the crafting menu. They aim and fire similarly to the Minecraft bow.**
  
@@ -36,7 +36,8 @@
 - Repair kits or parts from salvaged firearms can be used to repair and maintain your weapons.
  
 
-**Exotic weapons are powerful, but their designs have been lost to time... **
+**Exotic weapons are powerful, but their designs have been lost to time... Rediscover them!**
 
+- Unconventional weapons like Duckfoot Pistols, Musketoons, Nock Guns, and other variants are exotic weapons.
 - Design notes for certain parts and firearms must be found in dungeons, shipwrecks, and villages.
 - Config options exist that can enable exotic design notes and stop them from spawning in dungeon loot.
