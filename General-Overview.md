@@ -1,6 +1,6 @@
-**Old Guns brings a collection of mid-15th century to early 19th century black powder arms right to the front door of your dirt house:**
+**Old Guns supplies a collection of mid-15th century to early 19th century black powder arms to defend your homestead with:**
  
-- Tiered system of Matchlock, Wheellock, Flintlock, Caplock, and Needlefire firearms.
+- Tiered system of Matchlock, Wheellock, Flintlock, Caplock, and Rimfire firearms.
 - Weapons such as Derringers, Pistols, Carbines, Muskets, Blunderbusses.
 - Unconventional weapons like Duckfoot Pistols, Musketoons, Nock Guns, and other variants.
  
@@ -33,11 +33,10 @@
 - All weapons have a condition, which is based on their durability.
 - Weapons in fair condition or lower will have a chance to misfire.
 - Weapons in poor condition or lower will have a chance to explode in your hand.
-- Repair kits are craftable, and can be combined with a firearm in your crafting menu to repair them by 25%.
+- Repair kits or parts from salvaged firearms can be used to repair and maintain your weapons.
  
 
-**Exotic weapons are powerful, but their design notes (read: blueprints) must be found in dungeons.**
+**Exotic weapons are powerful, but their designs have been lost to time... **
 
-- Weapons like the Duckfoot pistol and Nock Gun cannot be crafted. They are exotic firearms.
-- Exotic weapon design notes are found in dungeon chests.
+- Design notes for certain parts and firearms must be found in dungeons, shipwrecks, and villages.
 - Config options exist that can enable exotic design notes and stop them from spawning in dungeon loot.
