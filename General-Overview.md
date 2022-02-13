@@ -5,14 +5,14 @@
 - Create naval guns, field cannons, rockets, and other ancient artillery pieces.
 
 
-**Most firearms are reloaded from the crafting menu. They aim and fire similarly to the Minecraft bow.**
+**Most firearms are reloaded from the crafting menu. They aim and fire similarly to a Minecraft bow.**
  
 - Multi-barreled weapons allow you to spend time upfront reloading for more time shooting.
 - Some multi-barreled weapons like the Duckfoot pistol and Nock Gun fire all their bullets at once... but still require reloading single rounds at a time.
 - Breech-loading weapons allow a crossbow-esqe reload, and will consume ammo and powder straight from the players inventory.
  
 
-**The firearms are set up weight categories as well as the aforementioned tiers of mechanism tech:**
+**The firearms have weight categories and tiers of mechanism tech.**
 
 - Light firearms like pistols can be dual-wielded, drawn fast, cheap, but lack the stopping power of larger pieces.
 - Carbines and other mid-sized guns provide a good balance of draw time, cost, and power, but cannot be dual-wielded.
